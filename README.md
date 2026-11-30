@@ -13,8 +13,15 @@ css/style.css             Japandi 크림/베이지 톤 반응형 스타일
 js/app.js                 데이터 렌더링, 탭/검색 필터, 3D 맵 핀 이동
 data/dashboard.json       대시보드 데이터 (여기만 고치면 화면이 갱신됩니다)
 assets/poppins-office-3d.png  3D 오피스 맵 이미지
-assets/favicon.svg        파비콘
+assets/favicon.svg        파비콘 원본 (SVG)
+assets/favicon-32x32.png  탭 아이콘 32×32
+assets/apple-touch-icon.png  iOS 홈 화면 아이콘 180×180 (풀블리드)
+assets/icon-192.png       Android 홈 화면 아이콘 192×192 (풀블리드)
+manifest.webmanifest      웹 앱 매니페스트 (이름·아이콘)
 ```
+
+파비콘 PNG는 `assets/favicon.svg`를 원본으로 렌더해 만듭니다. 둥근 모서리 타일은 SVG 그대로,
+홈 화면 아이콘은 OS가 직접 마스킹하도록 모서리 없는 풀블리드로 렌더합니다.
 
 ## 파트와 핀 위치
 
