@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포핀스 비서실 · 욘두 님의 하루</title>
+<meta name="description" content="포핀스 비서실 — 욘두 님의 일정·육아·이사·루틴을 한눈에 보는 대시보드 (2026.11.30 스냅샷).">
+<meta name="theme-color" content="#F7F5F0">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="포핀스 비서실">
+<meta property="og:description" content="욘두 님의 하루를 한눈에 — 일정·알림, 완두·육아, 이사·인테리어, 루틴·혜택">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://yondu0808.github.io/poppins-office/assets/poppins-office-3d.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#parts">본문으로 건너뛰기</a>
+
+<div class="page">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-badge" aria-hidden="true">ㄷ</span>
+      <div class="brand-text">
+        <h1>포핀스 비서실</h1>
+        <p class="brand-sub">욘두 님의 하루를 한눈에</p>
+      </div>
+    </div>
+    <p class="snapshot" aria-label="스냅샷 기준일 2026년 11월 30일">SNAPSHOT · 2026.11.30</p>
+  </header>
+
+  <nav class="toolbar" aria-label="파트 필터와 검색">
+    <div class="tabs" id="tabs" role="tablist" aria-label="파트 선택"></div>
+    <div class="search">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path>
+      </svg>
+      <label class="sr-only" for="search">일정·할 일·루틴 검색</label>
+      <input id="search" type="search" placeholder="일정·할 일·루틴 검색" autocomplete="off" spellcheck="false">
+      <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+    </div>
+  </nav>
+
+  <section class="hero" aria-label="오늘의 요약과 오피스 맵">
+    <article class="card workspace">
+      <p class="eyebrow">— WORKSPACE</p>
+      <h2>욘두 님, 오늘 챙길 <em>4개 파트</em>가<br class="br-wide"> 준비돼 있어요</h2>
+      <p class="lede">지도 위 핀을 누르면 그 자리의 파트가 바로 열려요.</p>
+      <ul class="chips" id="chips"></ul>
+      <div class="part-buttons" id="partButtons"></div>
+    </article>
+
+    <article class="card map">
+      <div class="map-head">
+        <p class="eyebrow">OFFICE MAP · 4 ROOMS</p>
+        <span class="map-hint">핀을 눌러 이동</span>
+      </div>
+      <div class="map-frame">
+        <img src="assets/poppins-office-3d.png" width="1254" height="1254"
+             alt="포핀스의 3D 오피스 — 책상과 모니터, 책장, 창가 화분과 서랍장, 바닥의 원형 러그">
+        <div class="pins" id="pins"></div>
+      </div>
+      <p class="map-caption">책상 모니터 · 책장 · 창가 · 러그 — 네 자리에 네 파트가 숨어 있어요.</p>
+    </article>
+  </section>
+
+  <p class="result-line" id="resultLine" hidden></p>
+
+  <main class="parts" id="parts"></main>
+  <p class="empty" id="empty" hidden>검색 결과가 없어요. 다른 낱말로 찾아보세요.</p>
+
+  <footer class="foot">
+    <p>포핀스 비서실 · 스냅샷 2026.11.30 · 공개용 요약 (연락처·주소·계정 정보 제외)</p>
+    <p class="foot-meta">데이터 <code>data/dashboard.json</code> · 갱신 시 이 파일만 바꾸면 돼요</p>
+  </footer>
+
+</div>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+{
+  "snapshot": "2026.11.30",
+  "owner": "욘두",
+  "updatedAt": "2026-11-30T14:44:00+09:00",
+  "note": "공개용 요약 스냅샷 — 연락처·주소·계정 등 민감 정보는 담지 않습니다.",
+  "highlights": [
+    { "text": "오늘 완두 출생신고", "part": "baby", "tone": "today" },
+    { "text": "내일 10:20 초희·완두 진료", "part": "schedule", "tone": "soon" },
+    { "text": "설문 누적 91건", "part": "routine", "tone": "plain" }
+  ],
+  "parts": [
+    {
+      "id": "schedule",
+      "label": "일정·알림",
+      "en": "SCHEDULE",
+      "source": "Apple Calendar",
+      "summary": "12월 8건 · 내일 10:20 진료",
+      "pin": { "x": 74.5, "y": 33.5, "room": "책장", "icon": "🗓" },
+      "items": [
+        {
+          "when": "12.01 (화)",
+          "time": "10:20–11:20",
+          "title": "초희·완두 진료",
+          "note": "내일 아침 첫 일정",
+          "badge": "내일",
+          "tone": "soon"
+        },
+        {
+          "when": "12.09 (수)",
+          "time": "09:00–14:00",
+          "title": "동민 반차",
+          "note": "",
+          "badge": "D-9",
+          "tone": "plain"
+        },
+        {
+          "when": "12.09 (수)",
+          "time": "10:00–11:00",
+          "title": "조리원 퇴소",
+          "note": "반차와 같은 날",
+          "badge": "D-9",
+          "tone": "plain"
+        },
+        {
+          "when": "12.10 (목)",
+          "time": "09:00–10:00",
+          "title": "산후도우미 시작",
+          "note": "",
+          "badge": "D-10",
+          "tone": "plain"
+        },
+        {
+          "when": "12.11 (금)",
+          "time": "종일",
+          "title": "완두 출생증명서 센터 제출",
+          "note": "",
+          "badge": "D-11",
+          "tone": "plain"
+        },
+        {
+          "when": "12.16 (수)",
+          "time": "종일",
+          "title": "❤️ (이태원)",
+          "note": "",
+          "badge": "D-16",
+          "tone": "plain"
+        },
+        {
+          "when": "12.30 (수)",
+          "time": "18:00–19:00",
+          "title": "산후도우미 종료",
+          "note": "",
+          "badge": "D-30",
+          "tone": "plain"
+        },
+        {
+          "when": "12.31 (목)",
+          "time": "종일",
+          "title": "동민 연차",
+          "note": "",
+          "badge": "D-31",
+          "tone": "plain"
+        }
+      ]
+    },
+    {
+      "id": "baby",
+      "label": "완두·육아",
+      "en": "BABY",
+      "source": "출생신고·지원금",
+      "summary": "오늘 출생신고 · 대기 2건",
+      "pin": { "x": 22, "y": 34, "room": "창가", "icon": "🍼" },
+      "items": [
+        {
+          "when": "오늘 11.30",
+          "time": "",
+          "title": "완두 출생신고",
+          "note": "직접 방문 예정 · 12.23 기한",
+          "badge": "오늘",
+          "tone": "today"
+        },
+        {
+          "when": "대기",
+          "time": "",
+          "title": "행복출산 원스톱 신청",
+          "note": "첫만남이용권 200만 · 부모급여 월 100만 · 아동수당 월 10만",
+          "badge": "대기",
+          "tone": "wait"
+        },
+        {
+          "when": "~2027.01.23",
+          "time": "",
+          "title": "서울형 산후조리경비 100만 원",
+          "note": "출산 후 60일 이내 · 서울맘케어",
+          "badge": "D-54",
+          "tone": "deadline"
+        },
+        {
+          "when": "대기",
+          "time": "",
+          "title": "건강보험 피부양자 등록",
+          "note": "출생신고 뒤 이어서 처리",
+          "badge": "대기",
+          "tone": "wait"
+        },
+        {
+          "when": "완료",
+          "time": "",
+          "title": "영등포 vs 은평 출산지원금 비교",
+          "note": "영등포 신고 후 이사 시 전입 권장",
+          "badge": "완료",
+          "tone": "done"
+        }
+      ]
+    },
+    {
+      "id": "move",
+      "label": "이사·인테리어",
+      "en": "HOME",
+      "source": "갈현e편한세상1단지",
+      "summary": "결정 1 · 확인 1",
+      "pin": { "x": 47, "y": 76, "room": "러그", "icon": "🪴" },
+      "items": [
+        {
+          "when": "결정 대기",
+          "time": "",
+          "title": "전체 공사 vs 부분 공사 범위 결정",
+          "note": "갈현e편한세상1단지 · 2층 필로티",
+          "badge": "결정 대기",
+          "tone": "wait"
+        },
+        {
+          "when": "확인 대기",
+          "time": "",
+          "title": "가전 결제 건 사용 카드 확인",
+          "note": "11월 실적 연동",
+          "badge": "확인 대기",
+          "tone": "wait"
+        },
+        {
+          "when": "완료",
+          "time": "",
+          "title": "Japandi 인테리어 레퍼런스 수집 & 할부 업체 조사",
+          "note": "",
+          "badge": "완료",
+          "tone": "done"
+        }
+      ]
+    },
+    {
+      "id": "routine",
+      "label": "루틴·혜택",
+      "en": "ROUTINE",
+      "source": "매일·매주 반복",
+      "summary": "매일 2 · 이번 주 마감 1",
+      "pin": { "x": 43, "y": 52.5, "room": "책상 모니터", "icon": "⚡" },
+      "items": [
+        {
+          "when": "매일",
+          "time": "11:30",
+          "title": "공공기관 기프티콘 설문 응모",
+          "note": "누적 91건 완료",
+          "badge": "매일",
+          "tone": "routine"
+        },
+        {
+          "when": "매일",
+          "time": "15:00",
+          "title": "스팀 게임 리뷰 v2 업그레이드",
+          "note": "46/87건 완료 · 잔여 41건",
+          "badge": "매일",
+          "tone": "routine",
+          "progress": { "done": 46, "total": 87 }
+        },
+        {
+          "when": "월·수·금",
+          "time": "14:00",
+          "title": "카드사 무TM 이벤트 점검",
+          "note": "주 3회 절약 조정 · KB 연말 모임 이벤트 QR 대기",
+          "badge": "주 3회",
+          "tone": "routine"
+        },
+        {
+          "when": "월·목",
+          "time": "10:00",
+          "title": "스레드 피클 팁 탐색",
+          "note": "",
+          "badge": "주 2회",
+          "tone": "routine"
+        },
+        {
+          "when": "일시정지",
+          "time": "",
+          "title": "토스뱅크 채용 메일 확인",
+          "note": "한도 절약을 위해 잠시 멈춤",
+          "badge": "일시정지",
+          "tone": "paused"
+        },
+        {
+          "when": "오늘 11.30",
+          "time": "",
+          "title": "네이버 현대카드 11월 실적 확인",
+          "note": "오늘 마감",
+          "badge": "마감",
+          "tone": "deadline"
+        },
+        {
+          "when": "12.15 / 12.17",
+          "time": "",
+          "title": "아시아나 마일리지 16,622마일",
+          "note": "12.15 기내면세 마감 · 12.17 대한항공 통합",
+          "badge": "D-15",
+          "tone": "soon"
+        }
+      ]
+    }
+  ]
+}
