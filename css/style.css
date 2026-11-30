@@ -7,7 +7,7 @@
   --ink: #2C2823;
   --ink-soft: #4A4238;
   --muted: #6B655B;
-  --muted-light: #9A9284;
+  --muted-light: #8C8375;
   --line: #ECE6DA;
   --line-strong: #E1D8C6;
   --accent: #F4B400;
@@ -340,6 +340,25 @@ code { font-family: var(--mono); font-size: .92em; background: #F3EEE3; padding:
 .part-btn .pb-label { font-size: 13.5px; font-weight: 700; letter-spacing: -0.02em; }
 .part-btn .pb-meta { font-size: 11.5px; color: var(--muted-light); letter-spacing: -0.01em; padding-left: 14px; }
 
+.mini-stats {
+  margin-top: auto;
+  padding-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  border-top: 1px dashed var(--line-strong);
+}
+.stat { display: flex; flex-direction: column; gap: 1px; }
+.stat b {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.stat span { font-size: 11px; color: var(--muted); letter-spacing: -0.01em; }
+
 /* ---------- map ---------- */
 
 .map {
@@ -615,6 +634,7 @@ code { font-family: var(--mono); font-size: .92em; background: #F3EEE3; padding:
   .workspace { padding: 24px 20px 22px; }
   .br-wide { display: none; }
   .part-buttons { grid-template-columns: 1fr; }
+  .mini-stats { margin-top: 24px; }
   .map { padding: 20px 18px 18px; }
   .part { padding: 20px 18px 14px; scroll-margin-top: 176px; }
   .item { grid-template-columns: 74px minmax(0, 1fr); gap: 5px 10px; }

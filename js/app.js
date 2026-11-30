@@ -14,6 +14,7 @@
     tabs: document.getElementById("tabs"),
     chips: document.getElementById("chips"),
     partButtons: document.getElementById("partButtons"),
+    miniStats: document.getElementById("miniStats"),
     pins: document.getElementById("pins"),
     parts: document.getElementById("parts"),
     search: document.getElementById("search"),
@@ -80,6 +81,16 @@
           '<span class="pb-label">' + esc(part.label) + "</span></span>" +
           '<span class="pb-meta">' + esc(part.summary || part.source || "") + "</span>" +
           "</button>"
+        );
+      })
+      .join("");
+  }
+
+  function renderMiniStats() {
+    el.miniStats.innerHTML = state.parts
+      .map(function (part) {
+        return (
+          '<div class="stat"><b>' + part.items.length + "</b><span>" + esc(part.label) + "</span></div>"
         );
       })
       .join("");
@@ -301,6 +312,7 @@
       renderTabs();
       renderChips(data);
       renderPartButtons();
+      renderMiniStats();
       renderPins();
       renderParts();
       bind();
