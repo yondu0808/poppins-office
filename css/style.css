@@ -646,5 +646,7 @@ code { font-family: var(--mono); font-size: .92em; background: #F3EEE3; padding:
 }
 
 @media (max-width: 420px) {
-  .snapshot { display: none; }
+  .brand h1 { font-size: 16px; }
+  .snapshot { font-size: 9px; letter-spacing: .04em; padding: 5px 8px; }
+  .page { padding: 0 12px 48px; }
 }
